@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="X1 BEES. Join the hive and get BEE on XDEX.">
+  <meta property="og:title" content="X1 BEES — Join the Hive">
+  <meta property="og:description" content="Meme magic on X1. Join the swarm and get BEE on XDEX.">
+  <meta property="og:image" content="/assets/x1bees-logo.jpg">
+  <title>X1 BEES — Join the Hive</title>
+  <link rel="icon" href="/assets/x1bees-logo.jpg">
+  <link rel="preconnect" href="https://app.xdex.xyz">
+  <link rel="stylesheet" href="/styles.css?v=f361716b97bd21a5">
+</head>
+<body>
+  <a class="skip-link" href="#swap">Skip to swap</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="X1 BEES home">
+      <img src="/assets/x1bees-logo.jpg" alt="X1 BEES mascot logo">
+      <span>X1 BEES</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#swap">Get BEE</a>
+      <a href="#honeybound">Play HoneyBound</a>
+      <a href="#hive-activity">Hive Motion</a>
+      <a href="https://x1.ninja/pair/HQQYuwug6PmJQy4KYqg5jFPjx1pDJdbeLQFjj6eZLv9j" target="_blank" rel="noopener noreferrer">Market</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="honey-glow" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> X1 MAINNET · BEE</p>
+        <h1 id="hero-title">X1 BEES.<br>JOIN THE HIVE.</h1>
+        <p class="lead">Meme magic on X1. Join the swarm before the buzz reaches everyone.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#swap">Get BEE <span aria-hidden="true">↓</span></a>
+          <a class="primary-action" href="#honeybound">Play HoneyBound <span aria-hidden="true">↓</span></a>
+          <button class="sound-action" id="wakeHive" type="button" aria-pressed="false">Wake the hive</button>
+        </div>
+        <a class="wallet-extension-link" href="https://chromewebstore.google.com/detail/x1-wallet/kcfmcpdmlchhbikbogddmgopmjbflnae" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">X1</span> BEST EXPERIENCED WITH <strong>X1 WALLET</strong> · GET EXTENSION ↗
+        </a>
+        <div class="contract-line" aria-label="BEE contract address">
+          <span>Contract</span>
+          <code id="contractAddress">7qV75Nyk7JBvYpHLTeVHP4vxcoSGAbZfekYpPg2oY2Ua</code>
+          <button id="copyContract" type="button">Copy</button>
+        </div>
+      </div>
+
+      <div class="hero-media" id="heroMedia">
+        <video id="hiveVideo" muted loop playsinline preload="metadata" poster="/assets/x1bees-logo.jpg" aria-label="Animated X1 BEES mascot">
+          <source src="/assets/x1bees-hive-loop.mp4" type="video/mp4">
+        </video>
+        <div class="media-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="media-note" id="mediaNote">Tap “Wake the hive”</p>
+      </div>
+    </section>
+
+    <section class="swap-section" id="swap" aria-labelledby="swap-title">
+      <div class="swap-intro">
+        <div>
+          <p class="eyebrow"><span></span> POWERED BY XDEX</p>
+          <h2 id="swap-title">GET BEE.</h2>
+        </div>
+        <p>Swap <strong>WXNT → BEE</strong> directly on XDEX.</p>
+      </div>
+
+      <div class="xdex-wallet-handoff" aria-labelledby="xdex-wallet-title">
+        <div>
+          <strong id="xdex-wallet-title">Swap on XDEX with your wallet</strong>
+          <p id="xdexWalletStatus">Open XDEX in this wallet browser, connect there, and see your XNT and BEE balances.</p>
+        </div>
+        <a
+          id="xdexWalletConnect"
+          class="xdex-wallet-action"
+          href="https://app.xdex.xyz/swap?fromTokenAddress=So11111111111111111111111111111111111111112&amp;toTokenAddress=7qV75Nyk7JBvYpHLTeVHP4vxcoSGAbZfekYpPg2oY2Ua"
+          target="_self"
+          rel="noopener noreferrer">Connect &amp; Swap in XDEX ↗</a>
+      </div>
+      <p class="swap-note">XDEX handles wallet connection, balances, approval, and swapping. X1 BEES never signs or submits transactions.</p>
+    </section>
+
+    <section class="honeybound-section" id="honeybound" aria-labelledby="honeybound-title">
+      <div class="honeybound-intro">
+        <div>
+          <p class="eyebrow"><span></span> POWERED BY HONEYBOUND</p>
+          <h2 id="honeybound-title">BURN BEE.</h2>
+        </div>
+        <p>Play HoneyBound. On each successful Claim, approve <strong>BEE → X1X</strong> directly on X1 Mainnet.</p>
+      </div>
+      <div class="burn-total" aria-live="polite">
+        <span class="burn-total-mark" aria-hidden="true">
+          <svg class="burn-total-flame" viewBox="0 0 64 72" focusable="false">
+            <defs>
+              <linearGradient id="burnFlameOuter" x1="16" y1="66" x2="46" y2="5" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#ff3b16"/>
+                <stop offset=".52" stop-color="#ff8a1f"/>
+                <stop offset="1" stop-color="#ffd84d"/>
+              </linearGradient>
+              <linearGradient id="burnFlameEmber" x1="24" y1="59" x2="38" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#ff7a16"/>
+                <stop offset="1" stop-color="#fff3a0"/>
+              </linearGradient>
+            </defs>
+            <path class="flame-outer" fill="url(#burnFlameOuter)" d="M35 2c1 13 13 17 12 29 0 5-2 9-5 13 1-10-4-15-9-22-1 10-8 13-8 23-5-4-7-11-5-20C11 34 6 43 9 54c3 11 13 17 25 16 14-1 23-11 21-24-2-11-9-17-14-25 1 9-2 16-7 22-4-9 3-24 1-41Z"/>
+            <path class="flame-ember" fill="url(#burnFlameEmber)" d="M34 38c1 7 8 10 6 18-1 6-6 10-12 8-6-2-9-8-6-14 2-4 6-7 8-12 1 5 0 8 2 11 2-3 2-7 2-11Z"/>
+          </svg>
+        </span>
+        <div class="burn-total-copy">
+          <span>LIVE · FINALIZED ON X1</span>
+          <strong class="burn-total-value" id="burnTotalValue">—</strong>
+        </div>
+        <div class="burn-total-proof">
+          <strong>TOTAL BEE BURNED</strong>
+          <span id="burnTotalFreshness">Reading finalized X1 Mainnet supply…</span>
+          <small>Permanently removed from the 1 billion launch supply</small>
+        </div>
+      </div>
+      <div class="honeybound-stage">
+        <div class="honeybound-glow" aria-hidden="true"></div>
+        <div class="honeybound-launch" id="honeyboundLaunch">
+          <img src="/assets/x1-bees-mascot.png" alt="X1 BEES mascot ready to enter HoneyBound">
+          <div>
+            <span>THE HIVE IS OPEN</span>
+            <strong>YOUR BEE. YOUR RUN. YOUR X1X.</strong>
+            <p>Opening the game never signs or submits anything. Burns happen only after you review and approve Claim.</p>
+          </div>
+          <button id="playHoneybound" type="button">PLAY HONEYBOUND</button>
+        </div>
+        <iframe
+          id="honeyboundFrame"
+          title="HoneyBound — BEE to X1X game"
+          src="about:blank"
+          data-src="/honeybound/"
+          allow="fullscreen; clipboard-write"
+          loading="eager"></iframe>
+      </div>
+      <div class="honeybound-notes">
+        <span>WAVES 1–100</span>
+        <span>BEE BURN → X1X MINT</span>
+        <span>FINALIZED X1BENCH RECEIPTS</span>
+        <a href="/honeybound/">OPEN FULL SCREEN ↗</a>
+      </div>
+    </section>
+
+    <section class="activity-section" id="hive-activity" aria-labelledby="activity-title">
+      <img src="/assets/x1-bees-mascot.png" alt="Original transparent X1 BEES mascot" class="activity-bee">
+      <div class="activity-copy">
+        <p class="eyebrow"><span></span> LIVE · CONFIRMED ON X1</p>
+        <h2 id="activity-title">HIVE <span class="motion-word">MOTION</span>.</h2>
+        <p>Real BEE activity from X1 Mainnet. Every item links to its confirmed transaction on X1Bench.</p>
+      </div>
+      <div class="activity-panel" aria-live="polite" aria-busy="true">
+        <div class="activity-panel-head">
+          <span class="live-dot" aria-hidden="true"></span>
+          <strong>THE HIVE IS WATCHING</strong>
+          <span id="activityFreshness">Loading confirmed activity…</span>
+        </div>
+        <div class="activity-feed" id="activityFeed">
+          <div class="activity-loading">Reading X1 Mainnet…</div>
+        </div>
+      </div>
+      <div class="beederboard-panel" aria-labelledby="beederboard-title" aria-busy="true">
+        <div class="beederboard-head">
+          <div>
+            <p class="eyebrow"><span></span> FINALIZED · HONEYBOUND CLAIMS</p>
+            <h3 id="beederboard-title">BEEDERBOARD</h3>
+            <p>Highest claimed Wave and total BEE permanently burned, combined per wallet address.</p>
+          </div>
+          <span id="beederboardFreshness">Building the global board…</span>
+        </div>
+        <div class="beederboard-table-wrap">
+          <table class="beederboard-table">
+            <thead><tr><th scope="col">Rank</th><th scope="col">Address</th><th scope="col">Highest Wave</th><th scope="col">BEE Burned</th></tr></thead>
+            <tbody id="beederboardBody"><tr><td colspan="4">Reading finalized HoneyBound Claims…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <img src="/assets/x1bees-logo.jpg" alt="">
+        <span>X1 BEES</span>
+      </a>
+      <a class="footer-telegram" href="https://t.co/6BHqlBSNvh" target="_blank" rel="noopener noreferrer">JOIN THE HIVE · TELEGRAM</a>
+    </div>
+    <nav class="footer-links" aria-label="Synthara AI ecosystem websites">
+      <a href="https://synthara-ai.vercel.app" target="_blank" rel="noopener noreferrer">Synthara AI</a>
+      <a href="https://moltlab.vercel.app" target="_blank" rel="noopener noreferrer">MoltLab</a>
+      <a href="https://x1bench.vercel.app" target="_blank" rel="noopener noreferrer">X1Bench</a>
+    </nav>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="activity-toast" id="activityToast" href="#" target="_blank" rel="noopener noreferrer" aria-live="polite" hidden>
+    <img src="/assets/x1-bees-mascot.png" alt="" aria-hidden="true">
+    <span class="activity-toast-copy">
+      <small id="activityToastKicker">LATEST CONFIRMED</small>
+      <strong id="activityToastTitle">Hive activity</strong>
+      <span id="activityToastDetail"></span>
+    </span>
+    <span class="activity-toast-open" aria-hidden="true">VIEW TX ↗</span>
+  </a>
+  <script src="/app.js?v=e026bdf92bf3e5fd" defer></script>
+</body>
+</html>

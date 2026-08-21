@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="x1x-title x1x-desc">
+  <title id="x1x-title">X1X token mark</title>
+  <desc id="x1x-desc">A gold atomic orbit surrounding the white X1X symbol in a dark token badge.</desc>
+  <defs>
+    <radialGradient id="x1x-bg" cx="50%" cy="42%" r="72%"><stop offset="0" stop-color="#221d0c"/><stop offset=".58" stop-color="#090909"/><stop offset="1" stop-color="#020202"/></radialGradient>
+    <linearGradient id="x1x-gold" x1="45" y1="54" x2="213" y2="202" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff17b"/><stop offset=".43" stop-color="#f0bd2d"/><stop offset="1" stop-color="#b96b05"/></linearGradient>
+    <linearGradient id="x1x-type" x1="72" y1="105" x2="189" y2="157" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffef4"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#e4cc78"/></linearGradient>
+    <filter id="x1x-glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M128 8 225 64v128l-97 56-97-56V64z" fill="url(#x1x-bg)" stroke="#f2bd35" stroke-width="5"/>
+  <path d="M128 18 216 69v118l-88 51-88-51V69z" fill="none" stroke="#ffe271" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="none" stroke="url(#x1x-gold)" stroke-width="5" filter="url(#x1x-glow)">
+    <ellipse cx="128" cy="128" rx="81" ry="35"/>
+    <ellipse cx="128" cy="128" rx="81" ry="35" transform="rotate(60 128 128)"/>
+    <ellipse cx="128" cy="128" rx="81" ry="35" transform="rotate(-60 128 128)"/>
+  </g>
+  <g fill="#ffe56a" stroke="#4d2d00" stroke-width="2">
+    <circle cx="47" cy="128" r="7"/><circle cx="169" cy="58" r="7"/><circle cx="169" cy="198" r="7"/>
+  </g>
+  <ellipse cx="128" cy="128" rx="73" ry="40" fill="#050505" stroke="#d99c18" stroke-opacity=".58" stroke-width="2"/>
+  <g fill="url(#x1x-type)">
+    <path d="M65 105h15l13 17 13-17h15l-20 24 21 25h-16l-13-18-14 18H64l21-25z"/>
+    <path d="m119 116 12-11h14v49h-15v-32l-11 7z"/>
+    <path d="M145 105h15l13 17 13-17h15l-20 24 21 25h-16l-13-18-14 18h-15l21-25z"/>
+  </g>
+  <path d="M72 109h7l14 18 14-18h7M151 109h7l15 18 14-18h7" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="4" fill="#fff2a2" filter="url(#x1x-glow)"/>
+</svg>

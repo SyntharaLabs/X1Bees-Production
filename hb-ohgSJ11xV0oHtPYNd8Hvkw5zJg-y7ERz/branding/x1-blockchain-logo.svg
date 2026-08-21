@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" role="img" aria-labelledby="x1-title x1-desc">
+  <title id="x1-title">X1 Blockchain</title>
+  <desc id="x1-desc">Gradient X1 wordmark encircled by a cyan, violet, and magenta polygonal network globe.</desc>
+  <defs>
+    <linearGradient id="x1-letter" x1="72" y1="32" x2="226" y2="133" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7cecff"/>
+      <stop offset="0.37" stop-color="#38d3b2"/>
+      <stop offset="0.7" stop-color="#b127e8"/>
+      <stop offset="1" stop-color="#6c4cff"/>
+    </linearGradient>
+    <linearGradient id="x1-mesh" x1="37" y1="121" x2="269" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#87fbff"/>
+      <stop offset="0.45" stop-color="#55b8ff"/>
+      <stop offset="0.72" stop-color="#a445ff"/>
+      <stop offset="1" stop-color="#ff4ee8"/>
+    </linearGradient>
+    <radialGradient id="x1-halo" cx="50%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#4fe5d1" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#6a40ff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#e447ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="x1-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <ellipse cx="151" cy="79" rx="116" ry="70" fill="url(#x1-halo)"/>
+
+  <g fill="none" stroke="url(#x1-mesh)" stroke-linecap="round" stroke-linejoin="round" opacity="0.82">
+    <path d="M47 119C27 92 32 58 56 35C78 14 113 6 148 8" stroke-width="1.55"/>
+    <path d="M148 8C201 6 253 35 267 78C273 96 270 116 262 131" stroke-width="1.65"/>
+    <path d="M39 96L50 74L42 58L59 40L76 31L71 18M50 74L72 68L58 48L84 52L76 31L103 24L89 12M72 68L54 91L78 104L49 113M84 52L104 37L103 24L126 17L148 8" stroke-width="0.8"/>
+    <path d="M184 13L204 27L224 24L236 42L255 49L249 68L269 79M204 27L195 45L220 53L236 42L238 66L249 68L240 87L269 79M220 53L205 73L232 78L240 87L226 103L259 111L262 131M232 78L248 93L226 103L236 124" stroke-width="0.8"/>
+    <path d="M54 91L66 119L89 135M49 113L72 130M236 124L225 143M259 111L251 139" stroke-width="0.75" opacity="0.7"/>
+  </g>
+
+  <g fill="url(#x1-mesh)" opacity="0.9">
+    <circle cx="47" cy="119" r="2"/><circle cx="50" cy="74" r="1.8"/><circle cx="59" cy="40" r="1.8"/>
+    <circle cx="84" cy="52" r="1.6"/><circle cx="103" cy="24" r="1.7"/><circle cx="148" cy="8" r="2"/>
+    <circle cx="204" cy="27" r="1.7"/><circle cx="236" cy="42" r="1.8"/><circle cx="249" cy="68" r="1.6"/>
+    <circle cx="269" cy="79" r="2"/><circle cx="259" cy="111" r="1.7"/><circle cx="262" cy="131" r="1.9"/>
+  </g>
+
+  <g fill="url(#x1-letter)" filter="url(#x1-soft-glow)">
+    <path d="M73 39h30l25 31l25-31h30l-39 46l39 47h-30l-25-31l-25 31H73l39-47z"/>
+    <path d="M190 58l20-19h24v93h-27V66l-17 15z"/>
+  </g>
+  <path d="M80 42h22l26 32l26-32h21" fill="none" stroke="#d9ffff" stroke-opacity="0.24" stroke-width="2"/>
+
+  <text x="150" y="158" fill="#f8f8fb" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.2">X1 BLOCKCHAIN</text>
+</svg>

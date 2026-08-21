@@ -1,0 +1,12 @@
+.vercel
+.qa-*
+
+# Local/provider/secret files excluded from Production backup
+.vercel/
+node_modules/
+target/
+.env
+.env.*
+!.env.example
+*keypair*.json
+.DS_Store

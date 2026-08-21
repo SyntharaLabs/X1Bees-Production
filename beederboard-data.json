@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-08-19T02:12:28.874Z",
+  "commitment": "finalized",
+  "checkpoint": "4ZC8GkVLFZM6VpvGBYrMjY2e9zP1RACNeiaz2gbi4Pzr9UzJJJqxkazD7yKqFcqtLGWRh3sMHAVKmA2rdN9UrNVe",
+  "checkpointSlot": 72627538,
+  "program": "BtEdQBkQQMs1u1wFaMutrzVu54FyQrVWaRf2qpbxWqi4",
+  "claimDiscriminator": "7b00b0c70a6f9245",
+  "signaturesScanned": 13102,
+  "claimsIncluded": 3165,
+  "addresses": 15,
+  "entries": [
+    {
+      "wallet": "Fx5tbcHuL7j8tkLudCuy7nw7htR6hH8PdLqvCHsSxsoD",
+      "highestWave": 100,
+      "burnedRaw": "6345800000000000",
+      "claims": 1875
+    },
+    {
+      "wallet": "CUXKSzzrq326enVSHSXs2729u8ZUmpSzBcKA6DcenzTn",
+      "highestWave": 100,
+      "burnedRaw": "514200000000000",
+      "claims": 114
+    },
+    {
+      "wallet": "EqijwyANTm8PhxDgEXAgP8yP6VYMEANdDsGdXrxAif4L",
+      "highestWave": 83,
+      "burnedRaw": "438100000000000",
+      "claims": 141
+    },
+    {
+      "wallet": "13xP5SAZzoekL8v9LgmYqzKEXtJtyRwjSDH1BEH3LH2F",
+      "highestWave": 81,
+      "burnedRaw": "467400000000000",
+      "claims": 161
+    },
+    {
+      "wallet": "8LeHRNV9ghS75sNUpfPy3tjG1RhNZwp9Y6MefkHMuAz6",
+      "highestWave": 68,
+      "burnedRaw": "234600000000000",
+      "claims": 68
+    },
+    {
+      "wallet": "CpLcbMwPj8bBLXWKBu3koYpTTbPY8r8Sbzafi1Uk3eK7",
+      "highestWave": 61,
+      "burnedRaw": "439100000000000",
+      "claims": 321
+    },
+    {
+      "wallet": "9hRBZEH2kigZDpbLKC1zte4CudpRvALRrfDfENTtRi2N",
+      "highestWave": 35,
+      "burnedRaw": "179000000000000",
+      "claims": 150
+    },
+    {
+      "wallet": "ARKaSfzZfSmqE275JLy2gKXBHUkLGZ6xUNnP9mhaNCTs",
+      "highestWave": 34,
+      "burnedRaw": "80600000000000",
+      "claims": 55
+    },
+    {
+      "wallet": "9MUKNHeVyqiALJFGv1F7VVCqCHNfxEukxTGXkCWaiP4B",
+      "highestWave": 34,
+      "burnedRaw": "76600000000000",
+      "claims": 52
+    },
+    {
+      "wallet": "9MUqzvyFsHVtQQkDufKdBgCzkRxixYeku9NVQJSa8yxW",
+      "highestWave": 32,
+      "burnedRaw": "181100000000000",
+      "claims": 172
+    },
+    {
+      "wallet": "Giz3FQFRNoihsQNWRJSyJX1HKF9pRB9VQbNS6xQALPSp",
+      "highestWave": 8,
+      "burnedRaw": "3600000000000",
+      "claims": 8
+    },
+    {
+      "wallet": "G8v6h13zYfXgRFYdPomm5j147AdWs9ePjcS1EQbnxqUL",
+      "highestWave": 7,
+      "burnedRaw": "9600000000000",
+      "claims": 37
+    },
+    {
+      "wallet": "8fBujtC8EzsBpvp1fNrZBoPPLq1D7FQ6tPQ9ZXaQBeSx",
+      "highestWave": 7,
+      "burnedRaw": "2900000000000",
+      "claims": 8
+    },
+    {
+      "wallet": "DYsiioNHePjAMwNY3WsG7DXQfiGky67d2Npv7HUEyMeG",
+      "highestWave": 2,
+      "burnedRaw": "300000000000",
+      "claims": 2
+    },
+    {
+      "wallet": "BVkjPc5hLeCjpVgm8hd5L3tsV4mV9SsRXPTrpxbzwLT7",
+      "highestWave": 1,
+      "burnedRaw": "100000000000",
+      "claims": 1
+    }
+  ]
+}
